@@ -9,14 +9,13 @@
 
 **Sistem Kasir dan Katalog UMKM**: aplikasi desktop, satu alur transaksi & CRUD lengkap, tanpa login.
 
-[📦 Unduh](#-unduh) • [✨ Fitur](#-fitur) • [🧱 Struktur OOP](#-struktur-oop) • [🚀 Instalasi](#-instalasi) • [🎥 Video Demo](#-video-demo)
-
+[📦 Unduh](#-unduh) • [✨ Fitur](#-fitur) • [🧱 Struktur OOP](#-struktur-oop) • [🚀 Instalasi](#-instalasi) 
 ---
 
 ## 📦 Unduh
 
-[![Download untuk Windows](https://img.shields.io/badge/DOWNLOAD%20UNTUK%20WINDOWS-KASIRKUPOS.EXE-1E7E34?style=for-the-badge)](https://github.com/USERNAME/REPO/releases/latest/download/KasirkuPOS.exe)
-[![Download Source Code](https://img.shields.io/badge/DOWNLOAD%20SOURCE%20CODE-ZIP-2E7D32?style=for-the-badge&logo=github)](https://github.com/USERNAME/REPO/archive/refs/heads/main.zip)
+[![Download untuk Windows](https://img.shields.io/badge/DOWNLOAD%20UNTUK%20WINDOWS-KASIRKUPOS.EXE-1E7E34?style=for-the-badge)](https://github.com/visillia26-droid/Kasirku-POS/releases/latest/download/KasirkuPOS.exe)
+[![Download Source Code](https://img.shields.io/badge/DOWNLOAD%20SOURCE%20CODE-ZIP-2E7D32?style=for-the-badge&logo=github)](https://github.com/visillia26-droid/Kasirku-POS/archive/refs/heads/main.zip)
 
 </div>
 
@@ -70,8 +69,8 @@ Proyek disusun secara modular ke dalam 4 file utama Python (sesuai spesifikasi U
 Tidak memerlukan instalasi *library* eksternal (hanya memakai pustaka standar Python: `tkinter`, `sqlite3`, `abc`, `datetime`).
 
 ```bash
-git clone https://github.com/USERNAME/REPO.git
-cd REPO
+git clone https://github.com/visillia26-droid/Kasirku-POS.git
+cd Kasirku-POS
 python main.py
 ```
 
@@ -83,21 +82,6 @@ pip install pyinstaller
 pyinstaller --onefile --windowed --name "KasirkuPOS" main.py
 ```
 Hasil file `.exe` akan berada di folder `dist/KasirkuPOS.exe`.
-
----
-
-## 🎥 Video Demo
-
-> **Tautan YouTube:** *(Tempel tautan video demo YouTube Unlisted/Public di sini)*
-
-### Daftar Timestamp Wajib
-| Timestamp | Segmen Pembahasan |
-| :--- | :--- |
-| `00:00` | Perkenalan (Nama, NIM, studi kasus) dan Struktur Folder Modular (`models`, `exceptions`, `database`, `main`) |
-| `00:45` | Bedah Class, Inheritance, Abstraction, Encapsulation (getter/setter), dan Dunder Method |
-| `10:00` | Bedah Collections (`list`/`dict of objects`) dan Custom Exception (`try-except-else-finally`) |
-| `15:00` | Bedah GUI Tkinter dan Database (alur CRUD dari class GUI ke `DatabaseManager`) |
-| `20:15` | Demo Aplikasi dan Uji Error (*Live Run*: Tambah, Ubah, Hapus, serta pemicu Custom Exception) |
 
 ---
 
