@@ -1,0 +1,23 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts (file .exe di-upload lewat GitHub Releases)
+build/
+dist/
+*.spec
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Folder referensi desain sementara
+stitch_sistem_pos_umkm_desktop/
